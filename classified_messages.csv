@@ -1,0 +1,141 @@
+timestamp,sender,message_text,source_file,classification
+2024-01-12 07:10:00,Dave Mitchell,"Yeah I've done a few. It's pretty standard, similar layout to the 600 series. Main difference is the PCB location - it's behind the top panel not the front
+Manuals are on the shared drive under Baxi",sample_chat.txt,STATEMENT
+2024-01-12 07:14:00,Dave Mitchell,"Morning all, this is the new engineers group. Use this for any questions on jobs, parts, scheduling etc. Keep it professional 👍",sample_chat.txt,STATEMENT
+2024-01-12 07:15:00,Mike Thompson,👍,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-12 07:22:00,+44 7700 900123,Cheers Dave,sample_chat.txt,STATEMENT
+2024-01-12 07:45:00,Ryan Cooper,"Morning. I'm at the job in Woodford this morning, the customer says the boiler was serviced last year but it's making a banging noise. What should I check first?",sample_chat.txt,QUESTION
+2024-01-12 07:46:00,Ryan Cooper,It's a Worcester Greenstar 30i,sample_chat.txt,STATEMENT
+2024-01-12 07:48:00,Dave Mitchell,"Check the pump speed first, then bleed the rads nearest the boiler. If it's still banging check the heat exchanger for limescale buildup",sample_chat.txt,STATEMENT
+2024-01-12 07:49:00,Ryan Cooper,Will do cheers,sample_chat.txt,STATEMENT
+2024-01-12 08:03:00,+44 7700 900123,Has anyone got a spare 22mm compression elbow? I've run out and Toolstation doesn't open til 8:30,sample_chat.txt,QUESTION
+2024-01-12 08:05:00,Mike Thompson,"I've got a couple in the van, I'm on Elm Road. Where are you?",sample_chat.txt,QUESTION
+2024-01-12 08:06:00,+44 7700 900123,"Chestnut Ave, 5 mins away. Legend thanks mate",sample_chat.txt,STATEMENT
+2024-01-12 08:30:00,Jake Wilson,What's the procedure for logging a warranty claim on a Vaillant ecoTEC? Customer is asking and I've not done one before,sample_chat.txt,QUESTION
+2024-01-12 08:32:00,Dave Mitchell,"Go on the Vaillant installer portal, you need your Gas Safe number. There's a step by step guide in the shared drive under Warranties",sample_chat.txt,STATEMENT
+2024-01-12 08:33:00,Jake Wilson,Where's the shared drive link again?,sample_chat.txt,QUESTION
+2024-01-12 08:34:00,Dave Mitchell,I'll send it over now,sample_chat.txt,STATEMENT
+2024-01-12 08:34:00,Dave Mitchell,<Media omitted>,sample_chat.txt,MEDIA_ONLY
+2024-01-12 09:15:00,Ryan Cooper,"The pump speed was set to 3, dropped it to 2 and the banging stopped. Customer happy 👍",sample_chat.txt,STATEMENT
+2024-01-12 09:16:00,Dave Mitchell,Nice one. Make sure you note that on the job sheet,sample_chat.txt,STATEMENT
+2024-01-12 09:45:00,+44 7700 900456,Morning guys. I'm on the Baxter Road job and the customer wants to know if we can fit a Nest thermostat instead of the Honeywell we quoted. What do I tell them?,sample_chat.txt,QUESTION
+2024-01-12 09:47:00,Dave Mitchell,We can do Nest but it's an extra £45 for the customer. Check they're happy with the price difference first,sample_chat.txt,STATEMENT
+2024-01-12 09:48:00,+44 7700 900456,Ok will do,sample_chat.txt,STATEMENT
+2024-01-12 10:02:00,Mike Thompson,Can someone order me a 28mm gate valve? I need it for tomorrow's job on Park Lane,sample_chat.txt,QUESTION
+2024-01-12 10:04:00,Dave Mitchell,I'll get Sarah to order it from City Plumbing. What size - full bore or standard?,sample_chat.txt,QUESTION
+2024-01-12 10:05:00,Mike Thompson,Full bore please,sample_chat.txt,REQUEST
+2024-01-12 10:06:00,Dave Mitchell,Sorted,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-12 10:30:00,Jake Wilson,"Not sure what to do with this one - the customer's got an old back boiler and wants us to remove it and fit a combi. But the flue run looks like it'll be over 10 metres.
+Is that even allowed under Building Regs?",sample_chat.txt,QUESTION
+2024-01-12 10:32:00,Dave Mitchell,"Max horizontal flue run for a combi is usually around 8-10m depending on the manufacturer. You'll need to check the specific boiler install manual.
+If it's borderline get me some photos and measurements and I'll come have a look",sample_chat.txt,STATEMENT
+2024-01-12 10:33:00,Jake Wilson,<Media omitted>,sample_chat.txt,MEDIA_ONLY
+2024-01-12 10:33:00,Jake Wilson,That's the current setup,sample_chat.txt,STATEMENT
+2024-01-12 10:34:00,Dave Mitchell,Yeah that's going to be tight. I'll swing by after my 2pm,sample_chat.txt,STATEMENT
+2024-01-12 11:00:00,Ryan Cooper,Lads what do we charge for a powerflush on a 10 rad system? Customer just asked for a price,sample_chat.txt,QUESTION
+2024-01-12 11:02:00,Dave Mitchell,£450+VAT for 10 rads. Add £25 per extra rad. If it needs a filter fitting too add £120 for a MagnaClean Pro2,sample_chat.txt,STATEMENT
+2024-01-12 11:03:00,Ryan Cooper,Cheers,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-12 11:15:00,+44 7700 900123,Has anyone done the new timesheet format? I can't figure out how to add overtime on it,sample_chat.txt,QUESTION
+2024-01-12 11:17:00,Mike Thompson,"Yeah it's a pain. You have to click the three dots menu then ""add hours"". It's not obvious at all",sample_chat.txt,STATEMENT
+2024-01-12 11:18:00,+44 7700 900123,Found it. Thanks Mike,sample_chat.txt,STATEMENT
+2024-01-12 11:45:00,+44 7700 900456,The Nest install is done. Do I need to register it on the customer's account or do they do that themselves?,sample_chat.txt,QUESTION
+2024-01-12 11:46:00,Dave Mitchell,Customer does it themselves. Just make sure the app connects to the thermostat before you leave,sample_chat.txt,STATEMENT
+2024-01-12 11:47:00,+44 7700 900456,👍,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-12 12:30:00,Jake Wilson,Anyone know if we have any 15mm chrome rad valves in stock? Customer doesn't like the white ones,sample_chat.txt,QUESTION
+2024-01-12 12:32:00,Mike Thompson,I think there's some in the lock-up. Check the shelf on the right,sample_chat.txt,STATEMENT
+2024-01-12 12:45:00,Ryan Cooper,"Quick question - when we quote for a boiler swap, do we include the magnetic filter in the price or is that an optional extra?",sample_chat.txt,QUESTION
+2024-01-12 12:47:00,Dave Mitchell,Always include it in the base price now. We changed that last month. Looks better value for the customer and we make more margin overall,sample_chat.txt,STATEMENT
+2024-01-12 12:48:00,Ryan Cooper,"Makes sense. I've been quoting it separately, I'll update my template",sample_chat.txt,STATEMENT
+2024-01-12 13:15:00,+44 7700 900123,I'm at a job where the customer is being really difficult. Keeps complaining about the mess even though I've put dust sheets down everywhere. What do I do?,sample_chat.txt,QUESTION
+2024-01-12 13:17:00,Dave Mitchell,"Stay polite, take photos of your dust sheets for our records. If they're still unhappy offer to do a final clean up at the end. Don't get into an argument",sample_chat.txt,STATEMENT
+2024-01-12 13:18:00,+44 7700 900123,Ok thanks. It's just frustrating,sample_chat.txt,STATEMENT
+2024-01-12 13:19:00,Dave Mitchell,I know mate. Part of the job unfortunately. If it gets worse give me a bell,sample_chat.txt,REQUEST
+2024-01-12 14:00:00,Jake Wilson,Dave can you approve my holiday request? I put it in last week for the 25th-29th March,sample_chat.txt,QUESTION
+2024-01-12 14:02:00,Dave Mitchell,"Yeah I saw it, approved. You're all good",sample_chat.txt,STATEMENT
+2024-01-12 14:03:00,Jake Wilson,Nice one thanks,sample_chat.txt,STATEMENT
+2024-01-12 14:30:00,Mike Thompson,What's the deal with the new van livery? Are we all getting it done or just the new vans?,sample_chat.txt,QUESTION
+2024-01-12 14:32:00,Dave Mitchell,Everyone's getting it done over the next month. I'll send round a schedule for when each van needs to go in,sample_chat.txt,STATEMENT
+2024-01-12 14:33:00,Mike Thompson,Ok no worries,sample_chat.txt,STATEMENT
+2024-01-12 15:00:00,+44 7700 900456,"How do I isolate a pressurised hot water cylinder? I've only worked on vented systems before.
+The isolation valve doesn't look standard",sample_chat.txt,QUESTION
+2024-01-12 15:03:00,Dave Mitchell,"There should be a blue handled valve on the cold feed going into the bottom of the cylinder. Turn that to close. Then open the lowest hot tap to release pressure
+DON'T touch the pressure relief valve",sample_chat.txt,STATEMENT
+2024-01-12 15:04:00,+44 7700 900456,"Found it, thanks Dave",sample_chat.txt,STATEMENT
+2024-01-12 15:30:00,Ryan Cooper,"Just finished the Woodford job. 4 rads bled, pump adjusted, customer signed off. Photos uploaded to the app",sample_chat.txt,STATEMENT
+2024-01-12 15:31:00,Dave Mitchell,Good work Ryan 👍,sample_chat.txt,STATEMENT
+2024-01-12 15:45:00,+44 7700 900123,Can someone tell me where the consumer unit is on the Elm Road job? The customer doesn't know and I need to isolate before I can work on the immersion,sample_chat.txt,QUESTION
+2024-01-12 15:47:00,Mike Thompson,It's in the utility room behind the washing machine. Bit of a tight squeeze,sample_chat.txt,STATEMENT
+2024-01-12 15:48:00,+44 7700 900123,Found it cheers,sample_chat.txt,STATEMENT
+2024-01-12 16:00:00,Jake Wilson,Do we still use the old quote template or has it been updated?,sample_chat.txt,QUESTION
+2024-01-12 16:02:00,Dave Mitchell,"New one went out last week. Check your email, Sarah sent it round on Thursday",sample_chat.txt,STATEMENT
+2024-01-12 16:03:00,Jake Wilson,Ah missed that. Got it now thanks,sample_chat.txt,STATEMENT
+2024-01-12 16:30:00,+44 7700 900456,Finished for the day. Timesheet submitted. One thing though - the Baxter Road customer wants us back next week to fit a towel rail in the bathroom. Should I book that in myself or go through the office?,sample_chat.txt,QUESTION
+2024-01-12 16:32:00,Dave Mitchell,Go through the office so Sarah can schedule it properly. Just text her the details and she'll sort it,sample_chat.txt,STATEMENT
+2024-01-12 16:33:00,+44 7700 900456,Will do 👍,sample_chat.txt,STATEMENT
+2024-01-12 16:45:00,Ryan Cooper,How do we handle it if a customer wants to pay cash? Do we still take it?,sample_chat.txt,QUESTION
+2024-01-12 16:47:00,Dave Mitchell,Yes we still take cash but you MUST write a receipt from the receipt book in your van and take a photo of it for the records. No exceptions,sample_chat.txt,STATEMENT
+2024-01-12 16:48:00,Ryan Cooper,Ok got it,sample_chat.txt,STATEMENT
+2024-01-12 17:00:00,Mike Thompson,Quick one - my MOT is coming up on the van next week. Do I book it myself or does the office handle that?,sample_chat.txt,QUESTION
+2024-01-12 17:02:00,Dave Mitchell,Office handles it. Let Sarah know the date and mileage and she'll book it in at our usual place,sample_chat.txt,STATEMENT
+2024-01-12 17:03:00,Mike Thompson,Thanks Dave,sample_chat.txt,STATEMENT
+2024-01-12 17:15:00,Jake Wilson,Dave I forgot to ask earlier - what's our policy on fitting customer-supplied parts? Had someone today wanting me to fit a tap they bought off Amazon,sample_chat.txt,QUESTION
+2024-01-12 17:18:00,Dave Mitchell,"We'll fit them but make clear we don't warranty the part itself, only our labour. Get them to sign the disclaimer form in the back of your job pack",sample_chat.txt,STATEMENT
+2024-01-12 17:19:00,Jake Wilson,Is that the blue form or the white one?,sample_chat.txt,QUESTION
+2024-01-12 17:20:00,Dave Mitchell,Blue form. White one is for the completion certificate,sample_chat.txt,STATEMENT
+2024-01-12 17:21:00,Jake Wilson,Cheers 👍,sample_chat.txt,STATEMENT
+2024-01-13 07:08:00,Ryan Cooper,Morning. Has anyone worked on a Baxi 800 before? Got one to service today and I've not seen this model,sample_chat.txt,QUESTION
+2024-01-13 07:11:00,Ryan Cooper,Thanks will check it out,sample_chat.txt,STATEMENT
+2024-01-13 07:30:00,+44 7700 900456,Can I get approval to buy a new pipe bender? Mine's knackered and it's costing me time on site,sample_chat.txt,QUESTION
+2024-01-13 07:32:00,Dave Mitchell,How much are we talking?,sample_chat.txt,QUESTION
+2024-01-13 07:33:00,+44 7700 900456,About £85 for a Rothenberger from Screwfix,sample_chat.txt,STATEMENT
+2024-01-13 07:34:00,Dave Mitchell,"Yeah go ahead, keep the receipt for expenses",sample_chat.txt,STATEMENT
+2024-01-13 07:35:00,+44 7700 900456,Cheers,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-13 08:00:00,Jake Wilson,What size copper pipe do I need for a gas supply to a 35kW combi? Can't remember if it's 22mm or 28mm,sample_chat.txt,QUESTION
+2024-01-13 08:02:00,Dave Mitchell,22mm is fine for up to 35kW on a run of less than 10m. If the run is longer go 28mm to be safe,sample_chat.txt,STATEMENT
+2024-01-13 08:03:00,Jake Wilson,Run is about 6m so 22mm it is. Thanks,sample_chat.txt,STATEMENT
+2024-01-13 08:30:00,+44 7700 900123,Sorry to be a pain but how do I add a photo to a job on the new app? The old one was easier,sample_chat.txt,QUESTION
+2024-01-13 08:32:00,Mike Thompson,"Tap the job, scroll down to ""attachments"" then hit the camera icon. You can add multiple at once",sample_chat.txt,STATEMENT
+2024-01-13 08:33:00,+44 7700 900123,"Got it. Why did they change it, the old app was fine 😂",sample_chat.txt,STATEMENT
+2024-01-13 09:00:00,Ryan Cooper,The Baxi 800 service went fine. One thing though - the flue seal looked a bit worn. Should I replace it or just note it?,sample_chat.txt,QUESTION
+2024-01-13 09:02:00,Dave Mitchell,Always replace if it looks worn. We've got spares in the lock-up. Note it on the service record too,sample_chat.txt,STATEMENT
+2024-01-13 09:03:00,Ryan Cooper,Will do,sample_chat.txt,ACKNOWLEDGEMENT
+2024-01-13 09:30:00,Mike Thompson,Does anyone know the torque setting for the new Megaflo connections? I want to make sure I don't overtighten,sample_chat.txt,QUESTION
+2024-01-13 09:32:00,Dave Mitchell,Should be in the Megaflo install manual but from memory it's about 40Nm for the 22mm connections. Don't go crazy with the wrench,sample_chat.txt,STATEMENT
+2024-01-13 09:33:00,Mike Thompson,👍 cheers,sample_chat.txt,STATEMENT
+2024-01-13 10:00:00,+44 7700 900456,Customer on Baxter Road has called the office to say there's a drip from the new pipework we fitted last week. I'm fully booked today though. Can someone else go?,sample_chat.txt,QUESTION
+2024-01-13 10:02:00,Dave Mitchell,Ryan can you squeeze that in? You're closest,sample_chat.txt,QUESTION
+2024-01-13 10:03:00,Ryan Cooper,Yeah I can go after lunch. What's the address?,sample_chat.txt,QUESTION
+2024-01-13 10:04:00,+44 7700 900456,"14 Baxter Road, EN4 8QJ. Thanks Ryan",sample_chat.txt,STATEMENT
+2024-01-13 10:05:00,Ryan Cooper,No worries 👍,sample_chat.txt,STATEMENT
+2024-01-13 10:30:00,Jake Wilson,"I keep seeing ""F28"" on Vaillant boilers. What does that fault code mean again?",sample_chat.txt,QUESTION
+2024-01-13 10:32:00,Dave Mitchell,"F28 is ignition failure. Check gas supply first, then the ignition leads and electrode. 9 times out of 10 it's the electrode needs cleaning or replacing",sample_chat.txt,STATEMENT
+2024-01-13 10:33:00,Jake Wilson,"Makes sense, the electrode looks pretty corroded. I'll swap it out",sample_chat.txt,STATEMENT
+2024-01-13 11:00:00,+44 7700 900123,What do we do if a customer cancels while I'm already on the way to the job? Do I still get paid for the callout?,sample_chat.txt,QUESTION
+2024-01-13 11:02:00,Dave Mitchell,Yes you get the callout fee. Log it in the app as a cancelled job and note the time you were notified. Office will handle the customer,sample_chat.txt,STATEMENT
+2024-01-13 11:03:00,+44 7700 900123,Ok thanks,sample_chat.txt,STATEMENT
+2024-01-13 11:30:00,Mike Thompson,Heads up - there's a burst water main on Oak Street so there's no water to about 20 houses. If anyone's got jobs in that area this afternoon you might want to reschedule,sample_chat.txt,STATEMENT
+2024-01-13 11:31:00,Dave Mitchell,Thanks for the heads up Mike. I'll let the office know,sample_chat.txt,STATEMENT
+2024-01-13 12:00:00,Ryan Cooper,Fixed the drip on Baxter Road. It was a compression fitting that wasn't tight enough. Sorted in 10 mins,sample_chat.txt,STATEMENT
+2024-01-13 12:01:00,+44 7700 900456,"Legend, thanks Ryan",sample_chat.txt,STATEMENT
+2024-01-13 12:30:00,Jake Wilson,Random question - are we insured to work on gas fires or just boilers and central heating?,sample_chat.txt,QUESTION
+2024-01-13 12:32:00,Dave Mitchell,"We're covered for all domestic gas work including fires, cookers, the lot. As long as you're Gas Safe registered for that category",sample_chat.txt,STATEMENT
+2024-01-13 12:33:00,Jake Wilson,Good to know. Customer on my next job has a gas fire that needs servicing,sample_chat.txt,STATEMENT
+2024-01-13 14:00:00,+44 7700 900123,The difficult customer from yesterday is calling the office to complain. Just wanted to give you a heads up Dave,sample_chat.txt,STATEMENT
+2024-01-13 14:02:00,Dave Mitchell,Cheers for letting me know. Did you take those photos I mentioned?,sample_chat.txt,QUESTION
+2024-01-13 14:03:00,+44 7700 900123,Yeah all uploaded to the job,sample_chat.txt,STATEMENT
+2024-01-13 14:04:00,Dave Mitchell,Good lad. I'll handle it from here,sample_chat.txt,STATEMENT
+2024-01-13 15:00:00,+44 7700 900456,How long should a standard boiler service take? I feel like I'm taking too long compared to the others,sample_chat.txt,QUESTION
+2024-01-13 15:02:00,Dave Mitchell,"About 45 mins to an hour for a straightforward one. Don't rush it though, quality matters more than speed. You'll get faster with practice",sample_chat.txt,STATEMENT
+2024-01-13 15:03:00,+44 7700 900456,"Ok that makes me feel better, I was at about 50 mins today",sample_chat.txt,STATEMENT
+2024-01-13 15:30:00,Ryan Cooper,Is there a checklist for what we need to check on an annual boiler service? I want to make sure I'm not missing anything,sample_chat.txt,QUESTION
+2024-01-13 15:32:00,Dave Mitchell,"Yeah there's one in the engineer handbook. Gas rate, flue readings, seals, condensate, heat exchanger, ignition, safety devices, all the usual. If you haven't got a copy of the handbook let me know",sample_chat.txt,REQUEST
+2024-01-13 15:33:00,Ryan Cooper,"I've got it somewhere, I'll dig it out. Would be handy to have a laminated one for the van though",sample_chat.txt,STATEMENT
+2024-01-13 15:34:00,Dave Mitchell,Good idea actually. I'll get some printed,sample_chat.txt,STATEMENT
+2024-01-13 16:00:00,Jake Wilson,Last one for today - customer wants a quote for underfloor heating in their kitchen extension. Do we do that or subcontract it?,sample_chat.txt,QUESTION
+2024-01-13 16:02:00,Dave Mitchell,We do it in house now. Ryan did the training last year. Ryan can you give Jake a hand pricing that one up?,sample_chat.txt,QUESTION
+2024-01-13 16:03:00,Ryan Cooper,Yeah no problem. Jake send me the floor area and I'll work out the pipe runs,sample_chat.txt,REQUEST
+2024-01-13 16:04:00,Jake Wilson,"Nice one, it's about 18 sqm. I'll send the plans over tonight",sample_chat.txt,STATEMENT
+2024-01-13 16:30:00,+44 7700 900123,"Done for the day. All jobs completed, timesheets done. See you tomorrow lads",sample_chat.txt,STATEMENT
+2024-01-13 16:31:00,Mike Thompson,Same here. Good day today 👍,sample_chat.txt,STATEMENT
+2024-01-13 16:32:00,Ryan Cooper,Yeah all good. See you in the morning,sample_chat.txt,STATEMENT
+2024-01-13 16:33:00,+44 7700 900456,👍 night all,sample_chat.txt,STATEMENT
